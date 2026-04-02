@@ -1,0 +1,16 @@
+[24-Mar-2026 21:25:20 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/abrir_chamado.php on line 62
+[24-Mar-2026 21:25:20 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'cliente_id' cannot be null in /home2/inlaud99/erpcondominios.com.br/chamados/actions/abrir_chamado.php:60
+Stack trace:
+#0 /home2/inlaud99/erpcondominios.com.br/chamados/actions/abrir_chamado.php(60): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home2/inlaud99/erpcondominios.com.br/chamados/actions/abrir_chamado.php on line 60
+[29-Mar-2026 12:07:07 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[29-Mar-2026 12:08:43 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[29-Mar-2026 12:09:08 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[31-Mar-2026 06:46:03 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[31-Mar-2026 06:46:58 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[31-Mar-2026 13:50:40 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[31-Mar-2026 13:51:15 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[31-Mar-2026 17:44:30 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[01-Apr-2026 14:26:52 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23
+[01-Apr-2026 14:29:13 America/Fortaleza] PHP Warning:  Undefined array key "client_id" in /home2/inlaud99/erpcondominios.com.br/chamados/actions/enviar_mensagem.php on line 23

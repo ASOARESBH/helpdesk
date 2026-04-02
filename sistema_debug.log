@@ -1,0 +1,5 @@
+[2026-03-24 21:22:36] [ERROR] [IP: 200.229.247.69] FALHA CRÍTICA DE CONEXÃO: SQLSTATE[HY000] [1045] Access denied for user 'inlaud99_erpcondo'@'localhost' (using password: YES)
+[2026-03-24 21:22:41] [ERROR] [IP: 200.229.247.69] FALHA CRÍTICA DE CONEXÃO: SQLSTATE[HY000] [1045] Access denied for user 'inlaud99_erpcondo'@'localhost' (using password: YES)
+[2026-03-24 21:22:44] [ERROR] [IP: 200.229.247.69] FALHA CRÍTICA DE CONEXÃO: SQLSTATE[HY000] [1045] Access denied for user 'inlaud99_erpcondo'@'localhost' (using password: YES)
+[2026-03-24 21:24:40] [INFO] [IP: 200.229.247.69] Teste de diagnóstico iniciado.
+[2026-03-24 21:28:36] [ERROR] [IP: 200.229.247.69] FALHA CRÍTICA DE CONEXÃO: SQLSTATE[HY000] [1045] Access denied for user 'inlaud99_erpcondo'@'localhost' (using password: YES)
